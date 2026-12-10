@@ -14,7 +14,6 @@ class ConcurrentReportService:
 
     def _generate_report(self, report_name, *args):
 
-        # Independent Database Connection
         connection = DBConnection.get_connection()
 
         try:
@@ -191,6 +190,46 @@ class ConcurrentReportService:
         return reports, execution_time
 
     # ==========================================
+    # DISPLAY GENERATED REPORTS
+    # ==========================================
+
+    def display_reports(self, reports):
+
+        print("\n" + "=" * 60)
+
+        print("              BANKSPHERE REPORTS")
+
+        print("=" * 60)
+
+        for report_name, report_data in reports.items():
+
+            print(f"\n===== {report_name.upper()} =====")
+
+            if not report_data:
+
+                print("No records found")
+
+                continue
+
+            if isinstance(report_data, (list, tuple)):
+
+                for record in report_data:
+
+                    print(record)
+
+            elif isinstance(report_data, dict):
+
+                for key, value in report_data.items():
+
+                    print(f"{key}: {value}")
+
+            else:
+
+                print(report_data)
+
+        print("\n" + "=" * 60)
+
+    # ==========================================
     # COMPARE EXECUTION TIMES
     # ==========================================
 
@@ -219,6 +258,12 @@ class ConcurrentReportService:
                 limit
             )
         )
+
+        # Display actual generated reports
+
+        self.display_reports(concurrent_reports)
+
+        # Performance comparison
 
         print("\n" + "=" * 60)
 
@@ -264,6 +309,11 @@ class ConcurrentReportService:
         elif sequential_time < concurrent_time:
 
             print("Result          : Sequential execution is faster")
+
+            print(
+                f"Additional Time : "
+                f"{abs(time_difference):.4f} seconds"
+            )
 
         else:
 
