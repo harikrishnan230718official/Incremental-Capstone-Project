@@ -1,0 +1,22 @@
+# ==========================================
+# BANKSPHERE DATABASE CONFIGURATION
+# ==========================================
+
+# SQL Server host
+host=127.0.0.1
+
+# SQL Server port
+port=1433
+
+# ODBC Driver
+driver=ODBC Driver 18 for SQL Server
+
+# Database name
+database=SBankSphereDB
+
+# SQL Server credentials
+username=YOUR_SQL_SERVER_USERNAME
+password=YOUR_SQL_SERVER_PASSWORD
+
+# Certificate configuration for local development
+trust_server_certificate=yes

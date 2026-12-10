@@ -1,0 +1,100 @@
+# ==========================================
+# DATABASE CREDENTIALS AND SECRETS
+# ==========================================
+
+config/db.properties
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# ==========================================
+# PYTHON VIRTUAL ENVIRONMENTS
+# ==========================================
+
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# PYTHON CACHE FILES
+# ==========================================
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*$py.class
+
+# ==========================================
+# IDE AND EDITOR FILES
+# ==========================================
+
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*.code-workspace
+
+# ==========================================
+# TESTING AND COVERAGE FILES
+# ==========================================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# BUILD AND DISTRIBUTION FILES
+# ==========================================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==========================================
+# DATABASE BACKUP FILES
+# ==========================================
+
+*.bak
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# LOG AND TEMPORARY FILES
+# ==========================================
+
+logs/
+*.log
+*.tmp
+temp/
+tmp/
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# ARCHIVE FILES
+# ==========================================
+
+*.zip
+*.tar.gz
+*.rar
