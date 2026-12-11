@@ -382,3 +382,4 @@ UNION ALL
 
 SELECT 'FraudFlag', COUNT(*)
 FROM FraudFlag;
+
